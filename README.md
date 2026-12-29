@@ -118,6 +118,22 @@ This is an academic thesis project, kept here for archiving.
 The original backend and API keys are no longer public, so the app will not work out of the box. 
 
 ## The Team That Made It Happen
+***Jerome M. Crisostomo***  
+BSCSSE | AN 42 | FEU-Alabang  
+*UI/UX Design & Frontend Developer*
+
+***Michael Dominic L. Liggayu***  
+BSCSSE | AN 42 | FEU-Alabang  
+*Documentation*
+
+***Christina Dave K. Salvador***  
+BSCSSE | AN 42 | FEU-Alabang  
+*Documentation*
+
 ***Eric V. Tividad Jr.***  
 BSCSSE | AN 42 | FEU-Alabang  
 *Project Lead & Fullstack Developer*
+
+***Jose Miguel B. Viado***  
+BSCSSE | AN 42 | FEU-Alabang  
+*Backend Developer*
